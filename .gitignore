@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Logs and local lab output
+*.log
+*.pyc
+
+# Local endpoint config (often has a real COM port)
+meshcore_ip.ini
+meshcore_ip_*.ini
+
+# Binaries — download Wintun yourself; never commit these
+*.dll
+*.exe
+*.pyd
+*.zip
+vendor/wintun.dll
+python/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,18 @@
+[endpoint]
+; Copy this file to meshcore_ip.ini and edit this host only.
+; Device Manager → Ports (COM & LPT) for the USB companion COM number.
+; Whole 10.91.0.0/24 is routed on mcip0. No peer address.
+
+port = COM1
+channel = iptest
+ip = 10.91.0.1
+netmask = 255.255.255.0
+payload = 100
+tun = mcip0
+baud = 115200
+
+; Log label is this PC's Windows hostname. It is not written to the radio.
+; Channel secret is SHA-256("#iptest")[:16] = afc027157a1ddde47ae00da0c4f389c7
+;
+; Pick a unique ip on 10.91.0.0/24 (several radios on the same #iptest):
+;   10.91.0.1 … 10.91.0.5

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meshcore-ip"
+version = "0.1.0"
+description = "IPv4 tunnel over a Meshcore channel (meshcore_py). Serial is companion control only."
+requires-python = ">=3.11"
+dependencies = [
+  "meshcore>=2.3.22",
+  "pyserial>=3.5",
+]
+
+[project.scripts]
+meshcore-ip = "meshcore_ip.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["meshcore_ip"]
